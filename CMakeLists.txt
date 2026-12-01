@@ -59,6 +59,7 @@ ifem_add_library(
     SIMDynElasticity.h
     SIMExplPhaseField.h
     SIMFractureDynamics.h
+    SIMFractureDynamicsImpl.h
     SIMFractureQstatic.h
     SIMPhaseField.h
   LIBRARIES
@@ -100,6 +101,8 @@ ifem_add_application(
     main_FractureDynamics.C
   HEADERS
     FractureArgs.h
+    FractureLaunch.h
+    FractureLaunchImpl.h
   LIBRARIES
     IFEM::FractureDynamics
 )
